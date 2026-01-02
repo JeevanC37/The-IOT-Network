@@ -5,46 +5,46 @@ Welcome to the official repository for our 3rd-year senior-led IoT project. This
 ---
 
 ## 📋 Project Overview
-[cite_start]We are building a unified IoT ecosystem where **ESP32 nodes** collect environmental data and communicate with a **Raspberry Pi Gateway**[cite: 1, 2]. Our goal is to bridge hardware and software using a professional-grade tech stack.
+We are building a unified IoT ecosystem where **ESP32 nodes** collect environmental data and communicate with a **Raspberry Pi Gateway**. Our goal is to bridge hardware and software using a professional-grade tech stack.
 
 ### **The Tech Stack**
-* [cite_start]**Communication:** **MQTT** (Publish/Subscribe architecture)[cite: 1].
-* [cite_start]**Logic Engine:** **Node-RED** for backend flow management[cite: 1].
-* [cite_start]**Visualization:** **ThingsBoard** for professional data dashboards[cite: 1].
+* **Communication:** **MQTT** (Publish/Subscribe architecture.
+* **Logic Engine:** **Node-RED** for backend flow management.
+* **Visualization:** **ThingsBoard** for professional data dashboards.
 
 ---
 
 ## 🛠 Lab Inventory & Components
 We are utilizing the following hardware available in our lab:
 
-* [cite_start]**Controllers:** Raspberry Pi 4, Pi 3, ESP32, and ESP8266[cite: 2].
-* [cite_start]**Sensors:** Ultrasonic, PIR, Gas, Soil Moisture, Waterflow, Laser, and Raindrop[cite: 2].
-* [cite_start]**Actuators:** Servo Motors (Standard & Metallic), Relays (1-channel & 3-channel), and Buzzers[cite: 2].
-* [cite_start]**Displays/Indicators:** OLED (4-pin & 7-pin) and various LEDs (RGB, Red, Green, Blue)[cite: 2].
+* **Controllers:** Raspberry Pi 4, Pi 3, ESP32, and ESP8266.
+* **Sensors:** Ultrasonic, PIR, Gas, Soil Moisture, Waterflow, Laser, and Raindrop.
+* **Actuators:** Servo Motors (Standard & Metallic), Relays (1-channel & 3-channel), and Buzzers.
+* **Displays/Indicators:** OLED (4-pin & 7-pin) and various LEDs (RGB, Red, Green, Blue).
 
 ---
 
 ## 👥 Task Allocation
 
 ### **Group 1: Gateway Team (SAP IDs: 61 – 68)**
-* [cite_start]**Hardware Tasks:** Research working and Python code for Traffic Light Systems, Push Buttons, and Touch Sensors on **Raspberry Pi**[cite: 1].
-* [cite_start]**Software Tasks:** Research **Node-RED**—definition, use cases, and installation on Pi[cite: 1].
+* **Hardware Tasks:** Research working and Python code for Traffic Light Systems, Push Buttons, and Touch Sensors on **Raspberry Pi**.
+* **Software Tasks:** Research **Node-RED**—definition, use cases, and installation on Pi.
 
 ### **Group 2: Node Team (SAP IDs: 69 – 75)**
-* [cite_start]**Hardware Tasks:** Research working and C++/Arduino code for Traffic Light Systems, Push Buttons, and Touch Sensors on **ESP32**[cite: 1].
-* [cite_start]**Software Tasks:** Research **ThingsBoard**—definition and local/cloud installation process[cite: 1].
+* **Hardware Tasks:** Research working and C++/Arduino code for Traffic Light Systems, Push Buttons, and Touch Sensors on **ESP32**.
+* **Software Tasks:** Research **ThingsBoard**—definition and local/cloud installation process.
 
 ### **Universal Task (All 15 Members)**
-* [cite_start]**MQTT Mastery:** All members must document the working of MQTT Brokers, Publishers, and Subscribers[cite: 1].
+* **MQTT Mastery:** All members must document the working of MQTT Brokers, Publishers, and Subscribers.
 
 ---
 
 ## 📂 Documentation Guidelines
 Every member must contribute a section to the project documentation including:
-1.  [cite_start]**Component Summary:** A clear explanation of the component/software[cite: 1].
-2.  [cite_start]**Circuit Diagram:** Connection details for the hardware[cite: 1].
-3.  [cite_start]**Code Snippet:** Tested and commented code (Python or C++)[cite: 1].
-4.  [cite_start]**Reference Links:** Relevant YouTube or documentation links[cite: 1].
+1.  **Component Summary:** A clear explanation of the component/software.
+2.  **Circuit Diagram:** Connection details for the hardware.
+3.  **Code Snippet:** Tested and commented code (Python or C++).
+4.  **Reference Links:** Relevant YouTube or documentation links.
 
 ---
 
